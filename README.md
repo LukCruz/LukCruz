@@ -63,4 +63,5 @@ E ai tudo bem? Muito prazer, eu me chamo Lukas Cruz, sou um profissional da áre
 <br/>
 
 
+<img width="220" height="165" alt="son-goku-goku" src="https://github.com/user-attachments/assets/3754cb54-e544-4b0f-be3c-1b57a247edcc" />
 </p>
